@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dauuxtq7o6qg1"
+path="res://.godot/imported/Windows XP Error Sound.mp3-6ba83cc8f3a540f7ce41e7e3f6c38dcd.mp3str"
+
+[deps]
+
+source_file="res://example_scene/tileset/res/Windows XP Error Sound.mp3"
+dest_files=["res://.godot/imported/Windows XP Error Sound.mp3-6ba83cc8f3a540f7ce41e7e3f6c38dcd.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

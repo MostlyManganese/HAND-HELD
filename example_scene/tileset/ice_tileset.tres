@@ -1,10 +1,12 @@
-[gd_resource type="TileSet" load_steps=5 format=3 uid="uid://2m3s0sb7hvq5"]
+[gd_resource type="TileSet" load_steps=9 format=3 uid="uid://2m3s0sb7hvq5"]
 
-[ext_resource type="Texture2D" uid="uid://8cyvha67jcxb" path="res://example_scene/tileset/res/foreground_tiles.png" id="1_clbax"]
-[ext_resource type="Texture2D" uid="uid://dqkbfjmloqix0" path="res://example_scene/tileset/res/background_tiles.png" id="2_ctdrm"]
+[ext_resource type="Texture2D" uid="uid://b30xyis6hrov8" path="res://example_scene/tileset/res/foreground_grass.png" id="1_1qang"]
+[ext_resource type="Texture2D" uid="uid://c5meelv8b8h8b" path="res://example_scene/tileset/res/background_tiles.png" id="2_ctdrm"]
+[ext_resource type="Texture2D" uid="uid://cytdf6dbnllgk" path="res://example_scene/tileset/res/foreground_test.png" id="3_qg1c0"]
+[ext_resource type="Texture2D" uid="uid://t8nnkuhr3mdh" path="res://example_scene/tileset/res/foreground_tiles.png" id="4_gh6tl"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_66r66"]
-texture = ExtResource("1_clbax")
+texture = ExtResource("1_1qang")
 0:0/0 = 0
 0:0/0/terrain_set = 0
 0:0/0/terrain = 0
@@ -137,6 +139,25 @@ texture = ExtResource("2_ctdrm")
 1:1/0 = 0
 1:2/0 = 0
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jgj0m"]
+texture = ExtResource("3_qg1c0")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sno3t"]
+texture = ExtResource("4_gh6tl")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+
 [resource]
 physics_layer_0/collision_layer = 1
 terrain_set_0/mode = 0
@@ -144,3 +165,5 @@ terrain_set_0/terrain_0/name = "ice"
 terrain_set_0/terrain_0/color = Color(0.326915, 0.311981, 0.744847, 1)
 sources/0 = SubResource("TileSetAtlasSource_66r66")
 sources/1 = SubResource("TileSetAtlasSource_fdtrb")
+sources/2 = SubResource("TileSetAtlasSource_jgj0m")
+sources/3 = SubResource("TileSetAtlasSource_sno3t")

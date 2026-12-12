@@ -3,10 +3,15 @@ extends CharacterBody2D
 const max_speed := 120.0
 const min_speed := 10.0
 const acceleration := 400.0
-const friction := 300.0
+const friction := 500.0
 
 const jump_speed := 320.0
 const gravity := 1200.0
+
+
+func _ready() -> void:
+	if Gloabal.checkpoint_pos != Vector2 (-999, 999):
+		global_position = Gloabal.checkpoint_pos
 
 func _physics_process(delta: float) -> void:
 	var input := Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")

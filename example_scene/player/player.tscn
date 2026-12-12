@@ -1,7 +1,7 @@
 [gd_scene load_steps=9 format=3 uid="uid://vhv1rpnkgdwh"]
 
-[ext_resource type="Texture2D" uid="uid://b5cjr3db4ct4d" path="res://example_scene/player/res/penguin.png" id="1_7plfi"]
-[ext_resource type="Script" path="res://example_scene/player/player.gd" id="1_hyxjm"]
+[ext_resource type="Texture2D" uid="uid://cefg7urrnbb1u" path="res://example_scene/player/res/penguin.png" id="1_7plfi"]
+[ext_resource type="Script" uid="uid://bqtsg0vp8g361" path="res://example_scene/player/player.gd" id="1_hyxjm"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_a5rn5"]
 size = Vector2(12, 12)
@@ -75,13 +75,13 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_hdeh0"]
 _data = {
-"RESET": SubResource("Animation_3uuva"),
-"idle": SubResource("Animation_joo78"),
-"jump": SubResource("Animation_2kmun"),
-"walk": SubResource("Animation_47f8k")
+&"RESET": SubResource("Animation_3uuva"),
+&"idle": SubResource("Animation_joo78"),
+&"jump": SubResource("Animation_2kmun"),
+&"walk": SubResource("Animation_47f8k")
 }
 
-[node name="Player" type="CharacterBody2D"]
+[node name="Player" type="CharacterBody2D" groups=["player"]]
 script = ExtResource("1_hyxjm")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
@@ -95,5 +95,5 @@ hframes = 4
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 libraries = {
-"": SubResource("AnimationLibrary_hdeh0")
+&"": SubResource("AnimationLibrary_hdeh0")
 }
